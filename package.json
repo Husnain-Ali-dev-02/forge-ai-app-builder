@@ -15,6 +15,8 @@
     "@clerk/themes": "^2.4.57",
     "@clerk/ui": "^1.23.0",
     "@cline/sdk": "^0.0.54",
+    "@prisma/adapter-pg": "^7.8.0",
+    "@prisma/client": "^7.8.0",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "lucide-react": "^1.21.0",
